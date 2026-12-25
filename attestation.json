@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.themesakura",
   "repo": "NDesumeur/neodex-plugin-theme-sakura",
-  "version": "1.0.0",
-  "sha256": "04c0ec19991fc79b4d45c8ef9339329f5ac3b01e40a1fab9f4bb046afd468eda",
-  "approvedAt": "2026-11-22T19:05:25.583Z",
+  "version": "1.1.0",
+  "sha256": "d6c0abeaad60675f250821ee4550abfb086df4951b764e4468c1f7ccd3d65d5e",
+  "approvedAt": "2026-12-25T02:28:41.834Z",
   "neobase": ">=4.1.0",
-  "signature": "0HOWECIea9+qREjdpWRhJMCXkBHVJ4azXpstI5CHyorq7Teglqpyh3HNZFuodw4CAUNRt0RIf+zhOu2yqBUYBQ=="
+  "signature": "3s7JZDk/6+uPerkp1h9XysnRRdvQ1rBseRsgYEDB/sMe02BYQMxZnXUiZjbb+l3OX0XAV73SJffqnZzoMgh9DA=="
 }
