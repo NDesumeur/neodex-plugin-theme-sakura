@@ -1,0 +1,4 @@
+/* le dessin du thème, sorti de NeoDex (styles.css) en 3.6.1 */
+[data-style=sakura] body{--barF:linear-gradient(0deg,rgb(var(--d19)),rgb(var(--d12)))}
+[data-style=sakura] body::before{height:3px;background:var(--pink)}
+[data-style=sakura] #start{border-radius:14px}

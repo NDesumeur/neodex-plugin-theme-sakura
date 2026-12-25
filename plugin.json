@@ -1,7 +1,7 @@
 {
   "id": "neodex.themesakura",
   "name": "Thème Sakura",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "NDesumeur",
   "icon": "icon.png",
   "neobase": ">=4.1.0",
@@ -30,7 +30,9 @@
       "light": "#ffd6e8",
       "third": "#9be8b4",
       "lift": 3,
-      "about": "Pastel doux, rose et vert tendre, coins ronds, sans balayage."
+      "about": "Pastel doux, rose et vert tendre, coins ronds, sans balayage.",
+      "css": "sakura.css",
+      "taskbar": "sakura-barre.css"
     }
   ]
 }
